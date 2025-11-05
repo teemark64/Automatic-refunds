@@ -81,7 +81,6 @@
         (ok new-purchase-id)
     )
 )
-
 ;; Request refund for a purchase
 (define-public (request-refund (purchase-id uint))
     (let
