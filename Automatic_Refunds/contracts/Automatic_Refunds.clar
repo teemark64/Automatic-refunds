@@ -126,7 +126,6 @@
         (stx-transfer? amount tx-sender (as-contract tx-sender))
     )
 )
-
 ;; Check if purchase is eligible for refund
 (define-read-only (is-refund-eligible (buyer principal) (purchase-id uint))
     (match (map-get? purchases { buyer: buyer, purchase-id: purchase-id })
