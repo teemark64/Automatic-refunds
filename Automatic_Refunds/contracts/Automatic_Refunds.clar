@@ -119,7 +119,6 @@
         )
     )
 )
-
 ;; Deposit funds to contract (for refund pool)
 (define-public (deposit-funds (amount uint))
     (begin
