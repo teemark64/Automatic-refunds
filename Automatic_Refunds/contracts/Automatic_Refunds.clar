@@ -50,7 +50,6 @@
         (ok true)
     )
 )
-
 ;; Create a new purchase record
 (define-public (create-purchase (amount uint) (reason (string-ascii 100)))
     (let
