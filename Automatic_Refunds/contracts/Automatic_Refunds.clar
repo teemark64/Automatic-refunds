@@ -171,7 +171,6 @@
 (define-read-only (get-current-timestamp)
     (ok (var-get current-timestamp))
 )
-
 ;; Admin: Update refund window
 (define-public (set-refund-window (new-window uint))
     (begin
