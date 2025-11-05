@@ -184,7 +184,6 @@
 (define-read-only (get-contract-balance)
     (ok (stx-get-balance (as-contract tx-sender)))
 )
-
 ;; Admin: Emergency withdraw (only owner)
 (define-public (emergency-withdraw (amount uint))
     (begin
