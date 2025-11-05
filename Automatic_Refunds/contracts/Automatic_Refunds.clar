@@ -148,7 +148,6 @@
 (define-read-only (get-purchase (buyer principal) (purchase-id uint))
     (ok (map-get? purchases { buyer: buyer, purchase-id: purchase-id }))
 )
-
 ;; Get time remaining for refund eligibility
 (define-read-only (get-time-remaining (buyer principal) (purchase-id uint))
     (match (map-get? purchases { buyer: buyer, purchase-id: purchase-id })
